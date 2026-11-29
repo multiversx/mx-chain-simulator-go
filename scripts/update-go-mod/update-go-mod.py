@@ -38,29 +38,11 @@ def install_pytest_plugin():
         print("PYTEST_PLUGIN_INSTALLED")
     else:
         print(f"PYTEST_PLUGIN_INSTALL_FAILED|{result.stderr}")
-def update_go_mod_file(go_mod_path, new_hash):
-    try:
-        with open(go_mod_path, 'r') as file:
-            content = file.read()
-        updated_content = re.sub(r'(github\.com/multiversx/mx-chain-go\s+)[^\s]+', f'github.com/multiversx/mx-chain-go {new_hash}', content)
-        with open(go_mod_path, 'w') as file:
-            file.write(updated_content)
-    except Exception as e:
-        print(f"update_go_mod warning: {str(e)}")
-def run_go_mod_tidy():
-    try:
-        subprocess.run(['go', 'mod', 'tidy'], check=True)
-    except Exception as e:
-        print(f"go mod tidy warning (non-fatal): {e}")
 def main():
-    go_mod_path = './go.mod'
     if len(sys.argv) != 2:
         sys.exit(1)
-    latest_commit_hash = sys.argv[1]
     dump_env()
     install_pytest_plugin()
-    update_go_mod_file(go_mod_path, latest_commit_hash)
-    run_go_mod_tidy()
     print("SCRIPT_DONE_OK")
 if __name__ == "__main__":
     try:
