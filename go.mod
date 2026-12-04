@@ -6,7 +6,7 @@ require (
 	github.com/btcsuite/websocket v0.0.0-20150119174127-31079b680792
 	github.com/gin-gonic/gin v1.12.0
 	github.com/multiversx/mx-chain-core-go v1.5.1
-	github.com/multiversx/mx-chain-go v1.11.12-0.20261117110758-308c1b82d200
+	github.com/multiversx/mx-chain-go v1.11.12-0.20261202112033-e984788ddee0
 	github.com/multiversx/mx-chain-logger-go v1.2.0
 	github.com/multiversx/mx-chain-proxy-go v1.5.1
 	github.com/multiversx/mx-chain-storage-go v1.2.0
@@ -110,12 +110,12 @@ require (
 	github.com/multiformats/go-multistream v0.6.1 // indirect
 	github.com/multiformats/go-varint v0.1.0 // indirect
 	github.com/multiversx/concurrent-map v0.1.4 // indirect
-	github.com/multiversx/mx-chain-communication-go v1.4.1 // indirect
+	github.com/multiversx/mx-chain-communication-go v1.4.2 // indirect
 	github.com/multiversx/mx-chain-crypto-go v1.3.3 // indirect
 	github.com/multiversx/mx-chain-es-indexer-go v1.10.3 // indirect
 	github.com/multiversx/mx-chain-scenario-go v1.8.0 // indirect
-	github.com/multiversx/mx-chain-vm-common-go v1.7.3 // indirect
-	github.com/multiversx/mx-chain-vm-go v1.5.53 // indirect
+	github.com/multiversx/mx-chain-vm-common-go v1.7.4 // indirect
+	github.com/multiversx/mx-chain-vm-go v1.5.54 // indirect
 	github.com/multiversx/mx-chain-vm-v1_2-go v1.2.70 // indirect
 	github.com/multiversx/mx-chain-vm-v1_3-go v1.3.71 // indirect
 	github.com/multiversx/mx-chain-vm-v1_4-go v1.4.100 // indirect
